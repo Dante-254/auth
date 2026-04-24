@@ -8,8 +8,9 @@ const app = express()
 app.set('view engine', 'ejs')
 
 app.get("/", (req, res) => {res.render('login')})
+app.use(express.static("public"))
 
-app.get("/signup", (req, res) => {res.render('singup')})
+app.get("/signup", (req, res) => {res.render('signup')})
 
 app.listen(8880, () => {
     console.log('Running on port 8880')
